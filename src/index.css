@@ -1,0 +1,13 @@
+@import "tailwindcss";
+  *{
+
+    line-height: 1.5;
+    /* font-family: Rezvan; */
+    direction: rtl;
+
+  }
+
+   @font-face{
+    font-family: "Rezvan";
+    src: url("./fonts/A-Rezvan/Rezvan/Rezvan-fat.ttf")format("ttf")
+   }
